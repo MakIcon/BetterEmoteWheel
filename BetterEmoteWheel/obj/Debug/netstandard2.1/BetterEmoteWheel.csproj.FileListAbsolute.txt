@@ -1,0 +1,8 @@
+C:\Users\makar\Downloads\BetterEmoteWheel_ClearOnWorldEntry_Source_Project\BetterEmoteWheel\BetterEmoteWheel\bin\Debug\netstandard2.1\BetterEmoteWheel.deps.json
+C:\Users\makar\Downloads\BetterEmoteWheel_ClearOnWorldEntry_Source_Project\BetterEmoteWheel\BetterEmoteWheel\bin\Debug\netstandard2.1\BetterEmoteWheel.dll
+C:\Users\makar\Downloads\BetterEmoteWheel_ClearOnWorldEntry_Source_Project\BetterEmoteWheel\BetterEmoteWheel\bin\Debug\netstandard2.1\BetterEmoteWheel.pdb
+C:\Users\makar\Downloads\BetterEmoteWheel_ClearOnWorldEntry_Source_Project\BetterEmoteWheel\BetterEmoteWheel\obj\Debug\netstandard2.1\BetterEmoteWheel.csproj.AssemblyReference.cache
+C:\Users\makar\Downloads\BetterEmoteWheel_ClearOnWorldEntry_Source_Project\BetterEmoteWheel\BetterEmoteWheel\obj\Debug\netstandard2.1\BetterEmoteWheel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\makar\Downloads\BetterEmoteWheel_ClearOnWorldEntry_Source_Project\BetterEmoteWheel\BetterEmoteWheel\obj\Debug\netstandard2.1\BetterEmoteWheel.csproj.CoreCompileInputs.cache
+C:\Users\makar\Downloads\BetterEmoteWheel_ClearOnWorldEntry_Source_Project\BetterEmoteWheel\BetterEmoteWheel\obj\Debug\netstandard2.1\BetterEmoteWheel.dll
+C:\Users\makar\Downloads\BetterEmoteWheel_ClearOnWorldEntry_Source_Project\BetterEmoteWheel\BetterEmoteWheel\obj\Debug\netstandard2.1\BetterEmoteWheel.pdb

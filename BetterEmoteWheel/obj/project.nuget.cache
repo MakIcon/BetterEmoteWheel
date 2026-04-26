@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "GJCErHas8yk=",
+  "success": true,
+  "projectFilePath": "D:\\JBProjects\\RIDER\\BetterEmoteWheel\\BetterEmoteWheel\\BetterEmoteWheel.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\makar\\.nuget\\packages\\netstandard.library.ref\\2.1.0\\netstandard.library.ref.2.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}
